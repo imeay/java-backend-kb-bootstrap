@@ -1,0 +1,7 @@
+interface:
+  display_name: "Java Backend KB Bootstrap"
+  short_description: "Bootstrap agent-ready Java backend knowledge bases"
+  default_prompt: "Use $java-backend-kb-bootstrap to initialize an agent-ready knowledge base for this Java backend project."
+
+policy:
+  allow_implicit_invocation: true
